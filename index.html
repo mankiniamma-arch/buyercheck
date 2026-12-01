@@ -1,12 +1,6 @@
 <!DOCTYPE html>
 <html lang="en-US">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=G-TS51WETC99"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
@@ -990,6 +984,61 @@
     .faq-item[open] summary::after { content: "−"; }
     .faq-item p { margin-top: 10px; font-size: 0.88rem; color: var(--text-muted); }
 
+    /* CarDesk US Ecosystem Cross-Link Buttons (Google Crawling & SEO) */
+    .network-tools-card {
+      background: linear-gradient(180deg, rgba(18, 21, 42, 0.95) 0%, rgba(12, 14, 29, 0.98) 100%);
+      border: 1px solid rgba(0, 240, 255, 0.25);
+    }
+    .network-btn-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .network-btn {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 4px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: #ffffff;
+      text-decoration: none;
+      transition: transform 0.16s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .network-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--neon-cyan);
+      box-shadow: 0 8px 22px rgba(0, 240, 255, 0.14);
+      text-decoration: none;
+    }
+    .network-btn.is-hub {
+      border-color: rgba(255, 42, 230, 0.45);
+      background: linear-gradient(135deg, rgba(0, 240, 255, 0.08), rgba(255, 42, 230, 0.1));
+    }
+    .network-btn.is-current {
+      border-color: rgba(0, 240, 255, 0.55);
+    }
+    .network-btn-title {
+      font-size: 0.92rem;
+      font-weight: 850;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .network-btn-arrow {
+      color: var(--neon-cyan);
+      font-weight: 900;
+    }
+    .network-btn-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
     /* Clean Unified Legal Footer (Dodo Payments Verification Ready) */
     .site-footer {
       margin-top: 32px;
@@ -1117,11 +1166,12 @@
       .roadmap-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
       .pipe-col { display: none; }
       .two-col, .pricing-grid, .specs-grid { grid-template-columns: 1fr; }
+      .network-btn-grid { grid-template-columns: 1fr 1fr; }
     }
     @media (max-width: 540px) {
       .wrap { padding: 20px 14px 40px; }
       .card, .roadmap-card { padding: 18px; }
-      .form-grid { grid-template-columns: 1fr; }
+      .form-grid, .network-btn-grid { grid-template-columns: 1fr; }
       .brand-sub-badge { display: none; }
       .brand-group svg { height: 36px; }
     }
@@ -1514,6 +1564,49 @@
           <p>Never. You get 4 free AI red-flag scans daily plus 1 starter VIN credit at $0. Optional credit packs like the $8.99 5-Car Pass are strictly one-time purchases covered by our 7-Day Refund Policy.</p>
         </details>
       </section>
+
+      <!-- CarDesk US All 5 AI Driver Tools — Cross-Portal SEO & Crawling Navigation -->
+      <section class="card network-tools-card" id="cardesk-tools" aria-label="Explore All CarDesk US Driver Tools">
+        <div class="card-head">
+          <h2>Explore All CarDesk US Driver Tools</h2>
+          <span class="badge-neon">All 50 States + D.C.</span>
+        </div>
+        <p class="muted-copy">
+          Protect your wallet across every U.S. driving situation with our dedicated CarDesk US AI portals.
+        </p>
+
+        <nav class="network-btn-grid" aria-label="CarDesk US Network Portals">
+          <a class="network-btn is-hub" href="https://cardeskus.com/" target="_blank" rel="noopener">
+            <span class="network-btn-title">CarDesk US Hub <span class="network-btn-arrow">→</span></span>
+            <span class="network-btn-sub">Official Command Center — All 5 AI Tools in One Place</span>
+          </a>
+
+          <a class="network-btn" href="https://ticket.cardeskus.com/" target="_blank" rel="noopener">
+            <span class="network-btn-title">Ticket AI <span class="network-btn-arrow">→</span></span>
+            <span class="network-btn-sub">Contest Unfair Parking &amp; Camera Tickets (50 States)</span>
+          </a>
+
+          <a class="network-btn is-current" href="https://buyercheck.cardeskus.com/">
+            <span class="network-btn-title">BuyerCheck AI <span class="network-btn-arrow">•</span></span>
+            <span class="network-btn-sub">Used Car Scam Scanner &amp; Official NHTSA VIN Check</span>
+          </a>
+
+          <a class="network-btn" href="https://obdchecker.cardeskus.com/" target="_blank" rel="noopener">
+            <span class="network-btn-title">OBD Checker <span class="network-btn-arrow">→</span></span>
+            <span class="network-btn-sub">Decode Dashboard Lights, OBD-II Codes &amp; Repair Costs</span>
+          </a>
+
+          <a class="network-btn" href="https://scamcheck.cardeskus.com/" target="_blank" rel="noopener">
+            <span class="network-btn-title">ScamCheck AI <span class="network-btn-arrow">→</span></span>
+            <span class="network-btn-sub">Spot Fake Toll Texts (SunPass, E-ZPass) &amp; DMV Scams</span>
+          </a>
+
+          <a class="network-btn" href="https://gas.cardeskus.com/" target="_blank" rel="noopener">
+            <span class="network-btn-title">Gas Tracker <span class="network-btn-arrow">→</span></span>
+            <span class="network-btn-sub">Snap Gas Receipts, Real MPG &amp; IRS Gig Tax Deductions</span>
+          </a>
+        </nav>
+      </section>
     </main>
   </div>
 
@@ -1521,12 +1614,12 @@
   <footer class="site-footer" id="legal-footer">
     <div class="footer-inner">
       <div class="footer-quick-links">
-        <a href="#aiScannerCard">Free AI Scam Scanner</a>
-        <a href="#vinScannerCard">NHTSA VIN Lookup</a>
-        <a href="#garageCard">My Garage</a>
-        <a href="#pricingSection">Pricing</a>
-        <a href="#used-car-faq">Buyer FAQ</a>
+        <a href="https://cardeskus.com/" target="_blank" rel="noopener">CarDesk US Hub</a>
         <a href="https://ticket.cardeskus.com/" target="_blank" rel="noopener">Ticket AI</a>
+        <a href="https://buyercheck.cardeskus.com/">BuyerCheck</a>
+        <a href="https://obdchecker.cardeskus.com/" target="_blank" rel="noopener">OBD Checker</a>
+        <a href="https://scamcheck.cardeskus.com/" target="_blank" rel="noopener">ScamCheck</a>
+        <a href="https://gas.cardeskus.com/" target="_blank" rel="noopener">Gas Tracker</a>
       </div>
 
       <div class="disclaimer-box">
